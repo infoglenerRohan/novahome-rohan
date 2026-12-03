@@ -4,6 +4,7 @@ My 60-day build for the Agentforce + Data 360 Expert Program (20-Nov-2026 → 18
 Every task builds the same fictional appliance retailer, **NovaHome**, ending in the
 *NovaHome Agentic Customer Operations* capstone (D54–D60).
 
+- **Repo:** https://github.com/infoglenerRohan/novahome-rohan
 - **Org:** personal Developer Edition with Agentforce + Data 360 (CLI alias `agentforceTrain1`)
 - **Source:** `force-app/` (Salesforce DX, API 65.0)
 - **Evidence:** `docs/dayNN/` (screenshots, prompt outputs, diagrams)
