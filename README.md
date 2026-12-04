@@ -14,7 +14,7 @@ Every task builds the same fictional appliance retailer, **NovaHome**, ending in
 | Day | Topic | Evidence |
 |---|---|---|
 | D01 | Free Agentforce + Data 360 org, default Employee agent | (screenshot) |
-| D02 | Dev tools, org tour, first grounded prompt | Repo ✅ · [org tour screenshots](docs/day02/screenshots/) · grounding lab ⏳ · stack map ⏳ |
+| D02 | Dev tools, org tour, first grounded prompt | Repo ✅ · [org tour screenshots](docs/day02/screenshots/) · [grounding lab](docs/day02/grounding-lab.md) ✅ · stack map (skipped for now) |
 | D03 | NovaHome data model, security & sample data | Objects `Warranty__c`, `Loyalty_Member__c`, `Shipment__c` · permission sets `NovaHome_Agent_Access` / `NovaHome_Admin` · 50 sample records in `data/` · restricted-user test `NovaHomeAgentAccessTest` (5/5 pass) |
 
 ## Working with the org
