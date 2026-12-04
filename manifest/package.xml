@@ -34,6 +34,15 @@
         <members>*</members>
         <name>Flow</name>
     </types>
+    <!-- Integration -->
+    <types>
+        <members>*</members>
+        <name>ExternalCredential</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>NamedCredential</name>
+    </types>
     <!-- Agentforce: agents, subagents (topics), actions, prompts -->
     <types>
         <members>*</members>
