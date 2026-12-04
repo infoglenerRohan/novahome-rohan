@@ -15,6 +15,7 @@ Every task builds the same fictional appliance retailer, **NovaHome**, ending in
 |---|---|---|
 | D01 | Free Agentforce + Data 360 org, default Employee agent | (screenshot) |
 | D02 | Dev tools, org tour, first grounded prompt | Repo ✅ · [org tour screenshots](docs/day02/screenshots/) · grounding lab ⏳ · stack map ⏳ |
+| D03 | NovaHome data model, security & sample data | Objects `Warranty__c`, `Loyalty_Member__c`, `Shipment__c` · permission sets `NovaHome_Agent_Access` / `NovaHome_Admin` · 50 sample records in `data/` · restricted-user test `NovaHomeAgentAccessTest` (5/5 pass) |
 
 ## Working with the org
 
@@ -23,4 +24,10 @@ sf project retrieve start --manifest manifest/package.xml -o agentforceTrain1   
 sf project deploy start --source-dir force-app -o agentforceTrain1              # push to org
 ```
 
-Salesforce-managed system metadata is excluded via `.forceignore`.
+```bash
+python3 scripts/generate-sample-data.py                                         # regenerate fictional sample data
+sf data import tree --plan data/novahome-plan.json -o agentforceTrain1          # load it
+sf apex run test --class-names NovaHomeAgentAccessTest -o agentforceTrain1 --synchronous   # restricted-user test
+```
+
+Salesforce-managed system metadata is excluded via `.forceignore`. All sample data is fictional (example.com emails, 555-01xx phones).

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Points__c</fullName>
+    <description>Current loyalty points balance.</description>
+    <inlineHelpText>Points balance. Cannot be negative.</inlineHelpText>
+    <label>Points</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <defaultValue>0</defaultValue>
+    <precision>9</precision>
+    <scale>0</scale>
+    <unique>false</unique>
+</CustomField>

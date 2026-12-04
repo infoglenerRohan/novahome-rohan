@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimated_Delivery__c</fullName>
+    <description>Expected delivery date (later sourced from the external Inventory API via MuleSoft).</description>
+    <inlineHelpText>Expected delivery date.</inlineHelpText>
+    <label>Estimated Delivery</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

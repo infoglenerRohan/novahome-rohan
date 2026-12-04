@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdFridge"
+      },
+      "Name": "NovaHome FrostLine Refrigerator",
+      "ProductCode": "REF-200",
+      "IsActive": true,
+      "Description": "Major appliance: 2-year warranty (3 for Gold members)."
+    },
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdWasher"
+      },
+      "Name": "NovaHome AquaWave Washer",
+      "ProductCode": "WSH-310",
+      "IsActive": true,
+      "Description": "Major appliance: 2-year warranty (3 for Gold members)."
+    },
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdDryer"
+      },
+      "Name": "NovaHome DryPro Dryer",
+      "ProductCode": "DRY-320",
+      "IsActive": true,
+      "Description": "Major appliance: 2-year warranty (3 for Gold members)."
+    },
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdOven"
+      },
+      "Name": "NovaHome ChefMaster Oven",
+      "ProductCode": "OVN-410",
+      "IsActive": true,
+      "Description": "Major appliance: 2-year warranty (3 for Gold members)."
+    },
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdDish"
+      },
+      "Name": "NovaHome CleanSweep Dishwasher",
+      "ProductCode": "DSH-220",
+      "IsActive": true,
+      "Description": "Major appliance: 2-year warranty (3 for Gold members)."
+    },
+    {
+      "attributes": {
+        "type": "Product2",
+        "referenceId": "ProdKettle"
+      },
+      "Name": "NovaHome BrewQuick Kettle",
+      "ProductCode": "KET-050",
+      "IsActive": true,
+      "Description": "Small appliance: 1-year replacement-only warranty."
+    }
+  ]
+}

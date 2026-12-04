@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purchase_Date__c</fullName>
+    <description>Date the product was purchased; warranty coverage starts here.</description>
+    <inlineHelpText>Date of purchase. Coverage starts on this date.</inlineHelpText>
+    <label>Purchase Date</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

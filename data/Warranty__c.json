@@ -1,0 +1,146 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War1"
+      },
+      "Contact__c": "@Con1",
+      "Product__c": "@ProdFridge",
+      "Order_Number__c": "NH-100201",
+      "Serial_Number__c": "SNFRI730137",
+      "Purchase_Date__c": "2025-06-12",
+      "Expiry_Date__c": "2028-06-12",
+      "Coverage_Type__c": "Gold Extended",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War2"
+      },
+      "Contact__c": "@Con2",
+      "Product__c": "@ProdWasher",
+      "Order_Number__c": "NH-100202",
+      "Serial_Number__c": "SNWAS730274",
+      "Purchase_Date__c": "2025-01-03",
+      "Expiry_Date__c": "2027-01-03",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War3"
+      },
+      "Contact__c": "@Con3",
+      "Product__c": "@ProdOven",
+      "Order_Number__c": "NH-100203",
+      "Serial_Number__c": "SNOVE730411",
+      "Purchase_Date__c": "2024-03-09",
+      "Expiry_Date__c": "2027-03-09",
+      "Coverage_Type__c": "Gold Extended",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War4"
+      },
+      "Contact__c": "@Con4",
+      "Product__c": "@ProdKettle",
+      "Order_Number__c": "NH-100204",
+      "Serial_Number__c": "SNKET730548",
+      "Purchase_Date__c": "2025-10-30",
+      "Expiry_Date__c": "2026-10-30",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War5"
+      },
+      "Contact__c": "@Con5",
+      "Product__c": "@ProdDish",
+      "Order_Number__c": "NH-100205",
+      "Serial_Number__c": "SNDIS730685",
+      "Purchase_Date__c": "2026-05-18",
+      "Expiry_Date__c": "2028-05-18",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War6"
+      },
+      "Contact__c": "@Con6",
+      "Product__c": "@ProdDryer",
+      "Order_Number__c": "NH-100206",
+      "Serial_Number__c": "SNDRY730822",
+      "Purchase_Date__c": "2024-09-25",
+      "Expiry_Date__c": "2026-09-25",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War7"
+      },
+      "Contact__c": "@Con7",
+      "Product__c": "@ProdWasher",
+      "Order_Number__c": "NH-100207",
+      "Serial_Number__c": "SNWAS730959",
+      "Purchase_Date__c": "2023-12-20",
+      "Expiry_Date__c": "2026-12-20",
+      "Coverage_Type__c": "Gold Extended",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War8"
+      },
+      "Contact__c": "@Con8",
+      "Product__c": "@ProdFridge",
+      "Order_Number__c": "NH-100208",
+      "Serial_Number__c": "SNFRI731096",
+      "Purchase_Date__c": "2026-02-07",
+      "Expiry_Date__c": "2028-02-07",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Claimed",
+      "Internal_Notes__c": "Compressor fault reported; claim approved, technician booked."
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War9"
+      },
+      "Contact__c": "@Con9",
+      "Product__c": "@ProdOven",
+      "Order_Number__c": "NH-100209",
+      "Serial_Number__c": "SNOVE731233",
+      "Purchase_Date__c": "2026-09-05",
+      "Expiry_Date__c": "2028-09-05",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Void",
+      "Internal_Notes__c": "Unit damaged by power surge per technician report: excluded under policy."
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "War10"
+      },
+      "Contact__c": "@Con10",
+      "Product__c": "@ProdDish",
+      "Order_Number__c": "NH-100210",
+      "Serial_Number__c": "SNDIS731370",
+      "Purchase_Date__c": "2025-09-10",
+      "Expiry_Date__c": "2027-09-10",
+      "Coverage_Type__c": "Standard",
+      "Status__c": "Active"
+    }
+  ]
+}

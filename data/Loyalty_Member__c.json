@@ -1,0 +1,104 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy1"
+      },
+      "Contact__c": "@Con1",
+      "Tier__c": "Gold",
+      "Points__c": 12450,
+      "Member_Since__c": "2023-02-03"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy2"
+      },
+      "Contact__c": "@Con2",
+      "Tier__c": "Silver",
+      "Points__c": 4300,
+      "Member_Since__c": "2024-09-25"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy3"
+      },
+      "Contact__c": "@Con3",
+      "Tier__c": "Gold",
+      "Points__c": 9800,
+      "Member_Since__c": "2023-11-30"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy4"
+      },
+      "Contact__c": "@Con4",
+      "Tier__c": "Bronze",
+      "Points__c": 650,
+      "Member_Since__c": "2026-08-06"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy5"
+      },
+      "Contact__c": "@Con5",
+      "Tier__c": "Silver",
+      "Points__c": 3900,
+      "Member_Since__c": "2025-04-13"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy6"
+      },
+      "Contact__c": "@Con6",
+      "Tier__c": "Bronze",
+      "Points__c": 0,
+      "Member_Since__c": "2026-11-04"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy7"
+      },
+      "Contact__c": "@Con7",
+      "Tier__c": "Gold",
+      "Points__c": 15200,
+      "Member_Since__c": "2021-12-30"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy8"
+      },
+      "Contact__c": "@Con8",
+      "Tier__c": "Silver",
+      "Points__c": 2750,
+      "Member_Since__c": "2025-07-22"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy9"
+      },
+      "Contact__c": "@Con9",
+      "Tier__c": "Bronze",
+      "Points__c": 900,
+      "Member_Since__c": "2026-05-18"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "Loy10"
+      },
+      "Contact__c": "@Con10",
+      "Tier__c": "Silver",
+      "Points__c": 5100,
+      "Member_Since__c": "2024-04-28"
+    }
+  ]
+}

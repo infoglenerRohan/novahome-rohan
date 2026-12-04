@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact__c</fullName>
+    <description>The customer this membership belongs to. Master-detail: a membership cannot exist without its customer and inherits the customer's sharing.</description>
+    <inlineHelpText>Customer who holds this membership.</inlineHelpText>
+    <label>Customer</label>
+    <trackHistory>false</trackHistory>
+    <type>MasterDetail</type>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Loyalty Memberships</relationshipLabel>
+    <relationshipName>Loyalty_Memberships</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

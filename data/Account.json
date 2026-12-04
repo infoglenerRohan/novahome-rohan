@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccNorth"
+      },
+      "Name": "NovaHome Customers - North",
+      "Description": "Retail customer group, North region (sample data)."
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccSouth"
+      },
+      "Name": "NovaHome Customers - South",
+      "Description": "Retail customer group, South region (sample data)."
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccEast"
+      },
+      "Name": "NovaHome Customers - East",
+      "Description": "Retail customer group, East region (sample data)."
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccWest"
+      },
+      "Name": "NovaHome Customers - West",
+      "Description": "Retail customer group, West region (sample data)."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Coverage_Type__c</fullName>
+    <description>Standard coverage or Gold Extended (extra year for Loyalty Gold members).</description>
+    <inlineHelpText>Standard, or Gold Extended for Loyalty Gold members (+1 year).</inlineHelpText>
+    <label>Coverage Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+                <value>
+                    <fullName>Standard</fullName>
+                    <default>true</default>
+                    <label>Standard</label>
+                </value>
+                <value>
+                    <fullName>Gold Extended</fullName>
+                    <default>false</default>
+                    <label>Gold Extended</label>
+                </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
