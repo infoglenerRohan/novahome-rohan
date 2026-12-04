@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>sSF0KD9XHxAc5W1FGndk0Wa2dFCcdeW5iBFQEPiXlZc=_1</activeVersionIdentifier>
+    <description>Day 2 grounding lab - Run 1: no context, shows hallucination risk.</description>
+    <developerName>NovaHome_Warranty_QA_Ungrounded</developerName>
+    <masterLabel>NovaHome Warranty Q&amp;A (Ungrounded)</masterLabel>
+    <templateVersions>
+        <content>You are a customer service assistant for NovaHome, an appliance retailer.
+
+Question: {!$Input:Question}
+</content>
+        <inputs>
+            <apiName>Question</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>Question</masterLabel>
+            <referenceName>Input:Question</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultGPT56Luna</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>sSF0KD9XHxAc5W1FGndk0Wa2dFCcdeW5iBFQEPiXlZc=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
