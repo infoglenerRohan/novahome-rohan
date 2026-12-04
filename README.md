@@ -14,7 +14,7 @@ Every task builds the same fictional appliance retailer, **NovaHome**, ending in
 | Day | Topic | Evidence |
 |---|---|---|
 | D01 | Free Agentforce + Data 360 org, default Employee agent | (screenshot) |
-| D02 | Dev tools, org tour, first grounded prompt | Repo ✅ · [org tour screenshots](docs/day02/screenshots/) (AI Models pending) · grounding lab ⏳ · stack map ⏳ |
+| D02 | Dev tools, org tour, first grounded prompt | Repo ✅ · [org tour screenshots](docs/day02/screenshots/) · grounding lab ⏳ · stack map ⏳ |
 
 ## Working with the org
 
